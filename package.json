@@ -5,6 +5,6 @@
   "type": "module",
   "description": "MatchPulse AI — Daily Football Match Hub & On-Demand v3.8 Quantitative Prediction Platform",
   "engines": {
-    "node": "20.x"
+    "node": "26.x"
   }
 }
